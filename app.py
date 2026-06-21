@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import os
 
-API_KEY = os.environ.get("ELEVENLABS_API_KEY")
+API_KEY = st.secrets["ELEVENLABS_API_KEY"]
 
 VOICES = {
     "Energetic (Adam)": "pNInz6obpgDQGcFmaJgB",
