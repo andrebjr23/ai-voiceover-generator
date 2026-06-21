@@ -4,7 +4,8 @@ Independent UGC and ad creators often can't afford professional voice actors, bu
 
 ## Live demo
 https://ai-voiceover-generator-gnayqmqzcqpxxhieuubsxz.streamlit.app/
-
+## Demo video
+https://youtu.be/zk_Vt3-ewxQ
 ## Features
 - Paste any ad script and generate a voiceover instantly
 - Choose between voice options
